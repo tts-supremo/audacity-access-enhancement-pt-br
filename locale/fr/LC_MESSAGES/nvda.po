@@ -1,0 +1,671 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Audacity AppModule\n"
+"Report-Msgid-Bugs-To: paulber19\n"
+"POT-Creation-Date: 2025-07-21 15:20+0200\n"
+"PO-Revision-Date: 2025-07-21 15:20+0200\n"
+"Last-Translator: paulber19 <paulber19@laposte.net>\n"
+"Language-Team: paul from scriptNVDA <paulber19@laposte.net>\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Poedit-KeywordsList: _;gettext;gettext_noop\n"
+"X-Poedit-Basepath: ../../..\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Generator: Poedit 3.4.4\n"
+"X-Poedit-Bookmarks: -1,-1,-1,96,-1,-1,-1,-1,-1,-1\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: appModules/audacity/__init__.py:112
+msgid "Recording stopped"
+msgstr "Enregistrement arrêté"
+
+#: appModules/audacity/__init__.py:115
+msgid "Recording"
+msgstr "Enregistrement"
+
+#: appModules/audacity/__init__.py:209
+msgid "selection: "
+msgstr "sélection : "
+
+#: appModules/audacity/__init__.py:256 appModules/audacity/__init__.py:296
+#, python-format
+msgid "%s not available"
+msgstr "%s non disponible"
+
+#: appModules/audacity/__init__.py:337
+msgid "No track"
+msgstr "Aucune piste"
+
+#: appModules/audacity/__init__.py:473
+msgid "units of hours"
+msgstr "unités des heures"
+
+#: appModules/audacity/__init__.py:475
+msgid "dozens of hours"
+msgstr "dizaines des heures"
+
+#: appModules/audacity/__init__.py:477
+msgid "units of minutes"
+msgstr "unités des minutes"
+
+#: appModules/audacity/__init__.py:479
+msgid "dozens of minutes"
+msgstr "dizaines des minutes"
+
+#: appModules/audacity/__init__.py:481
+msgid "units of seconds"
+msgstr "unités des secondes"
+
+#: appModules/audacity/__init__.py:483
+msgid "dozens of seconds"
+msgstr "dizaines des secondes"
+
+#: appModules/audacity/__init__.py:485
+msgid "hundreds of seconds"
+msgstr "centaines des secondes"
+
+#: appModules/audacity/__init__.py:487
+msgid "thounsands of seconds"
+msgstr "milliers des secondes"
+
+#: appModules/audacity/__init__.py:489
+msgid "tens thousands of seconds"
+msgstr "dizaines de milliers des secondes"
+
+#: appModules/audacity/__init__.py:491
+msgid "hundreds thousands of seconds"
+msgstr "centaines de milliers des secondes"
+
+#: appModules/audacity/__init__.py:493
+msgid "tenths of seconds"
+msgstr "dizième des secondes"
+
+#: appModules/audacity/__init__.py:495
+msgid "hundredths of seconds"
+msgstr "centièmes des secondes"
+
+#: appModules/audacity/__init__.py:497
+msgid "thousandths of seconds"
+msgstr "millièmes des secondes"
+
+#: appModules/audacity/__init__.py:499
+msgid "units of days"
+msgstr "unités des jours"
+
+#: appModules/audacity/__init__.py:501
+msgid "dozens of days"
+msgstr "dizaines des jours"
+
+#: appModules/audacity/__init__.py:503
+msgid "units"
+msgstr "unités"
+
+#: appModules/audacity/__init__.py:505
+msgid "dozens"
+msgstr "dizaines"
+
+#: appModules/audacity/__init__.py:507
+msgid "hundreds"
+msgstr "centaines"
+
+#: appModules/audacity/__init__.py:509
+msgid "thousands"
+msgstr "milliers"
+
+#: appModules/audacity/__init__.py:511
+msgid "tens of thousands"
+msgstr "dizaines de milliers des secondes"
+
+#: appModules/audacity/__init__.py:513
+msgid "hundreds of thousands"
+msgstr "centaines de milliers des secondes"
+
+#: appModules/audacity/__init__.py:515
+msgid "millions"
+msgstr "millions"
+
+#: appModules/audacity/__init__.py:517
+msgid "units of samples"
+msgstr "unités des échantillonsunités des jours"
+
+#: appModules/audacity/__init__.py:519
+msgid "dozens of samples"
+msgstr "dizaines des échantillons"
+
+#: appModules/audacity/__init__.py:521
+msgid "hundreds of samples"
+msgstr "centaines des échantillons"
+
+#: appModules/audacity/__init__.py:523
+msgid "thounsands of samples"
+msgstr "milliers des échantillons"
+
+#: appModules/audacity/__init__.py:525
+msgid "tens thousands of samples"
+msgstr "dizaines de milliers des échantillons"
+
+#: appModules/audacity/__init__.py:527
+msgid "hundreds thousands of samples"
+msgstr "centaines de milliers des échantillons"
+
+#: appModules/audacity/__init__.py:532
+msgid "hours"
+msgstr "heures"
+
+#: appModules/audacity/__init__.py:534
+msgid "minutes"
+msgstr "minutes"
+
+#: appModules/audacity/__init__.py:536
+msgid "thousands seconds"
+msgstr "milles secondes"
+
+#: appModules/audacity/__init__.py:538
+msgid "seconds"
+msgstr "secondes"
+
+#: appModules/audacity/__init__.py:540
+msgid "hundredths seconds"
+msgstr "centièmes de secondes"
+
+#: appModules/audacity/__init__.py:542
+msgid "milliseconds"
+msgstr "millisecondes"
+
+#: appModules/audacity/__init__.py:544
+msgid "days"
+msgstr "jours"
+
+#: appModules/audacity/__init__.py:546
+msgid "thousand samples"
+msgstr "mille échantillons"
+
+#: appModules/audacity/__init__.py:548
+msgid "samples"
+msgstr "échantillons"
+
+#: appModules/audacity/__init__.py:843
+msgid ""
+"Report the selection. Twice: report selection's first time. Third: report "
+"selection's second time"
+msgstr ""
+"Annoncer la sélection. Deux appuis: annoncer son premier temps. Trois "
+"appuis: annoncer son second temps"
+
+#: appModules/audacity/__init__.py:847
+msgid "Report the selection"
+msgstr "Annoncer la sélection"
+
+#: appModules/audacity/__init__.py:850
+msgid "Report selection's first time"
+msgstr "Annoncer le premier temps de la sélection"
+
+#: appModules/audacity/__init__.py:853
+msgid "Report selection's second time"
+msgstr "Annoncer le second temps de la sélection"
+
+#: appModules/audacity/__init__.py:856
+msgid "Report audio position"
+msgstr "Annoncer la position du curseur audio"
+
+#: appModules/audacity/__init__.py:860
+msgid "Enable or disable automatic report of selection's changes"
+msgstr ""
+"Activer ou désactiver l'annonce automatique  des changements de sélection"
+
+#: appModules/audacity/__init__.py:863
+msgid "Report the pressed state of Pause , Play and  Record buttons"
+msgstr ""
+"Annoncer l'état pressé des boutons \"lecture\", \"Pause\", et "
+"\"Enregistrement\""
+
+#: appModules/audacity/__init__.py:866
+msgid "Reports the current level of playback meter peak"
+msgstr "Annoncer le niveau courant du vu-mètre de crète  en lecture"
+
+#: appModules/audacity/__init__.py:869
+msgid "Reports the current recording meter peak   level"
+msgstr "Annoncer le niveau courant du vu-mètre de crète  en enregistrement"
+
+#: appModules/audacity/__init__.py:872
+msgid "Reports the playback level"
+msgstr "Annoncer le niveau de lecture"
+
+#: appModules/audacity/__init__.py:875
+msgid "Reports the recording level"
+msgstr "Annoncer le niveau d'enregistrement"
+
+#: appModules/audacity/__init__.py:878
+msgid "Reports the current playback speed level"
+msgstr "Annoncer la vitesse courante de lecture"
+
+#: appModules/audacity/__init__.py:881
+msgid "Display add-on user manual"
+msgstr "Afficher le manuel utilisateur de l'extension"
+
+#: appModules/audacity/__init__.py:884
+msgid "Display audacity guide"
+msgstr "Afficher le guide d'Audacity"
+
+#: appModules/audacity/__init__.py:887
+msgid "Launch  command shell"
+msgstr "Lancer l'interpréteur de commande"
+
+#: appModules/audacity/__init__.py:890
+msgid "Report the duration contained in a time edit zone"
+msgstr "Annoncer la durée contenu dans une zone d'édition d'un temps"
+
+#: appModules/audacity/__init__.py:893
+msgid "Display shell scripts's list"
+msgstr "Afficher la liste des  scripts de l'interpréteur de commande"
+
+#: appModules/audacity/__init__.py:906 appModules/audacity/__init__.py:912
+msgid ""
+"The addon audacityAccessEnhancement is not compatible with this version of "
+"Audacity. The application module will be temporarily disabled."
+msgstr ""
+"L'extension audacityAccessEnhancement n'est pas compatible avec cette "
+"version d'Audacity. Le module d'application sera temporairement désactivé."
+
+#: appModules/audacity/__init__.py:909 shared/au_addonConfigManager.py:193
+msgid "Warning"
+msgstr "Avertissement"
+
+#: appModules/audacity/__init__.py:1023
+#, python-format
+msgid "(command: %s)"
+msgstr "(commande: %s)"
+
+#: appModules/audacity/__init__.py:1175
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:29
+msgid "Report automaticaly selection's changes"
+msgstr "Annoncer automatiquement les changements de sélection"
+
+#: appModules/audacity/__init__.py:1178
+msgid "Don't report automaticaly selection change"
+msgstr "Ne pas Annoncer automatiquement les changements de sélection"
+
+#: appModules/audacity/__init__.py:1185
+msgid "Not in tracks view"
+msgstr "Pas dans la vue de piste"
+
+#: appModules/audacity/__init__.py:1226 appModules/audacity/__init__.py:1238
+#: appModules/audacity/au_timerControl.py:267
+msgid "Selection: "
+msgstr "Sélection: "
+
+#: appModules/audacity/__init__.py:1280 appModules/audacity/au_objects.py:427
+msgid "record button pressed"
+msgstr "bouton enregistrement enfoncé"
+
+#: appModules/audacity/__init__.py:1284
+msgid "play button pressed"
+msgstr "bouton lecture enfoncé"
+
+#: appModules/audacity/__init__.py:1288
+msgid "Pause button pressed"
+msgstr "Bouton pause enfoncé"
+
+#: appModules/audacity/__init__.py:1292 appModules/audacity/au_objects.py:440
+msgid "No button pressed"
+msgstr "Aucun bouton enfoncé"
+
+#: appModules/audacity/__init__.py:1353
+msgid "Please wait ..."
+msgstr "Veuillez patienter ..."
+
+#: appModules/audacity/__init__.py:1376
+msgid "Error: Add-on user manual is not found"
+msgstr "Erreur: le manuel utilisateur de l'extension"
+
+#: appModules/audacity/__init__.py:1397
+msgid "Error: audacity guide is not found"
+msgstr "Erreur: le guide d'audacity  n'est pas disponible"
+
+#: appModules/audacity/__init__.py:1445
+msgid "Shell's scripts"
+msgstr "Scripts de l'interpréteur de commandes"
+
+#: appModules/audacity/__init__.py:1478
+msgid "Scripts:"
+msgstr "Scripts :"
+
+#: appModules/audacity/__init__.py:1495
+msgid "&Run script"
+msgstr "&Lancer le script"
+
+#: appModules/audacity/au_informationDialog.py:33
+msgid "Informations"
+msgstr "Informations"
+
+#: appModules/audacity/au_informationDialog.py:58
+msgid "Co&py to Clipboard"
+msgstr "Co&pier dans le presse-papier"
+
+#: appModules/audacity/au_informationDialog.py:83
+msgid "Copied"
+msgstr "Copié"
+
+#: appModules/audacity/au_informationDialog.py:90
+msgid "Error, the information cannot be copied to the clipboard"
+msgstr "Erreur, l'information ne peut pas être copiée dans le presse-papier"
+
+#: appModules/audacity/au_objects.py:18
+msgid "Upper panel"
+msgstr "Panneau supérieur"
+
+#: appModules/audacity/au_objects.py:20
+msgid "Lower panel"
+msgstr "Panneau inférieur"
+
+#: appModules/audacity/au_objects.py:22
+msgid "Main panel"
+msgstr "Panneau principal"
+
+#: appModules/audacity/au_time.py:86
+msgid "one day"
+msgstr "un jour"
+
+#: appModules/audacity/au_time.py:89
+#, python-format
+msgid "%s days"
+msgstr "%s jours"
+
+#: appModules/audacity/au_time.py:93
+msgid "one hour"
+msgstr "une heure"
+
+#: appModules/audacity/au_time.py:96
+#, python-format
+msgid "%s hours"
+msgstr "%s heures"
+
+#: appModules/audacity/au_time.py:102
+msgid "1 minute"
+msgstr "Une minute"
+
+#: appModules/audacity/au_time.py:105
+#, python-format
+msgid "%s minutes"
+msgstr "%s minutes"
+
+#: appModules/audacity/au_time.py:111
+#, python-brace-format
+msgid "1 second {0}"
+msgstr "une seconde {0}"
+
+#: appModules/audacity/au_time.py:114
+#, python-brace-format
+msgid "{0} seconds {1}"
+msgstr "{0} secondes {1}"
+
+#: appModules/audacity/au_time.py:118
+#, python-format
+msgid "0 second %s"
+msgstr "0 seconde %s"
+
+#: appModules/audacity/au_time.py:124
+#, python-format
+msgid "%s second"
+msgstr "%s secondes"
+
+#: appModules/audacity/au_time.py:128
+msgid "0 second"
+msgstr "0 seconde"
+
+#: appModules/audacity/au_time.py:133
+msgid "one sample"
+msgstr "un échantillon"
+
+#: appModules/audacity/au_time.py:136
+#, python-format
+msgid "%s samples"
+msgstr "%s échantillons"
+
+#: appModules/audacity/au_time.py:139
+msgid "0 sample"
+msgstr "0 échantillon"
+
+#: appModules/audacity/au_timerControl.py:190
+msgid "Audio position at start of track"
+msgstr "Position audio en début de piste"
+
+#: appModules/audacity/au_timerControl.py:210
+msgid "Audio position at selection's start"
+msgstr "Position audio en début de sélection"
+
+#: appModules/audacity/au_timerControl.py:277
+#: appModules/audacity/au_timerControl.py:286
+msgid "no selection"
+msgstr "aucune sélection"
+
+#: appModules/audacity/au_utils.py:28
+#, python-format
+msgid "%s dialog is allready open"
+msgstr "%s dialogue est déjà ouvert"
+
+#: appModules/audacity/au_utils.py:37
+#, python-brace-format
+msgid "{addonSummary}'s add-on - {dialogTitle}"
+msgstr "{addonSummary} - {dialogTitle}"
+
+#: buildVars.py:24
+msgid "Audacity multi-track editor: accessibility enhancement"
+msgstr "Éditeur multipiste Audacity: complément d'accessibilité"
+
+#: buildVars.py:28
+msgid ""
+"This add-on adds extra functionality when working with Audacity\n"
+"\n"
+"* a script to report the audio position,\n"
+"* a script to report the selection,\n"
+"* a script to announce the state of the  \"Pause\",  \"Play\" and \"record\" "
+"buttons,\n"
+"* automatic audio position changes report ,\n"
+"* automatic selection changes report (can be disabled),\n"
+"* time spin box editting support,\n"
+"* use of spacebar to press a button,\n"
+"* script to report playback/recording peak level,\n"
+"* script to report playback/record slider level,\n"
+"* script to report playback speed,\n"
+"* script to display add-on user manual,\n"
+"* script to display audacity guide written by David Bailes.\n"
+"\n"
+"\n"
+"This version of the extension has been tested with audacity 3.7.1, 3.6.4, "
+"3.6.2, 3.5.1. Lower versions are no supported, nor 32-bit versions.\n"
+msgstr ""
+"Cette extension améliore l'accessibilité du logiciel Audacity en apportant:\n"
+"\n"
+"* un script  pour annoncer la position audio,\n"
+"* un script  pour annoncer la sélection,\n"
+"* un script pour annoncer l'état des boutons \"Pause\", \"Lecture\" et "
+"\"Enregistrement\",\n"
+"* l'annonce automatique des changements de la position audio,\n"
+"* l'annonce automatique des changements de la sélection (désactivable),\n"
+"* le support vocal pour les boite de sélection définissant un temps ou une "
+"durée Audacity,\n"
+"* l'utilisation possible de la barre d'espace pour appuyer sur un bouton,\n"
+"* un  script pour lire le niveau courant des vu-mètres de crète  en lecture "
+"ou enregistrement,\n"
+"* un  script pour lire le niveau courant des potentiomètres de lecture ou "
+"d'enregistrement,\n"
+"* un  script pour lire  la vitesse de lecture,\n"
+"* un  script pour afficher le manuel utilisateur de l'extension,\n"
+"* un script pour afficher le guide d'audacity écrit par  David Bailes.\n"
+"\n"
+"\t\n"
+"\n"
+"Cette version de l'extension a été testée avec audacity 3.7.1, 3.6.4, 3.6.2, "
+"3.5.1. Les versions inférieures ne sont pas prises en charge, ni les "
+"versions 32 bits\n"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:23
+msgid "Options"
+msgstr "Options"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:37
+msgid "Use space bar and Enter keys to press button"
+msgstr ""
+"Utiliser les touches barre d'espace  ou Entrée pour appuyer sur un bouton"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:44
+msgid "Report name of toolbars's Panels"
+msgstr "Annoncer le nom des panneaux de barres d'outils"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:51
+msgid "EnhancedAnnouncement  of edit spin boxes"
+msgstr "Améliorer l'annonce des boites de sélection numérique"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:83
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:99
+msgid "Update"
+msgstr "Mise à jour"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:92
+msgid "Automatically check for &updates"
+msgstr "Rechercher &automatiquement les mises à jour"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:99
+msgid "Update also release versions to &developpement versions"
+msgstr ""
+"&Mettre aussi à jour les versions stable vers les versions de développement"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:106
+msgid "&Check for update"
+msgstr "&Rechercher une mise à jour"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:111
+msgid "View &history"
+msgstr "&Voir l'historique"
+
+#: globalPlugins/audacityAccessEnhancement/au_configGui.py:154
+msgid "Settings"
+msgstr "Paramètres"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:102
+#, python-brace-format
+msgid "Downloading {name}"
+msgstr "Téléchargement de {name} en cours"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:117
+#, python-brace-format
+msgid "Error downloading update for {name}."
+msgstr "Erreur lors du téléchargement de la mise à jour de {name}."
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:171
+#, python-brace-format
+msgid "Cannot update {name} - missing file or invalid file format"
+msgstr ""
+"Impossible de mettre à jour {name} - fichier manquant ou format de fichier "
+"incorrect"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:188
+msgid "Updating"
+msgstr "Mise à jour en cours"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:190
+msgid "Please wait while the add-on is being updated."
+msgstr "Veuillez patienter durant la mise à jour de l'extension."
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:212
+#, python-brace-format
+msgid "Failed to update {name} add-on"
+msgstr "Échec de la mise à jour de l'extension {name}"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:256
+#, python-brace-format
+msgid "{summary} - update"
+msgstr "{summary} - mise à jour"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:269
+msgid "The service is temporarily under maintenance. Please, try again later."
+msgstr ""
+"Le service est momentanément en maintenance. Veuillez réessayer plus tard."
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:297
+#, python-brace-format
+msgid ""
+"The update is not compatible with this version of NVDA. Minimum NVDA "
+"version: {minYear}.{minMajor}, last tested: {testedYear}.{testedMajor}."
+msgstr ""
+"La mise à jour n'est pas compatible avec cette version de NVDA. Version "
+"minimum de NVDA : {minYear}.{minMajor}, dernière version testée : "
+"{testedYear}.{testedMajor}."
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:357
+#, python-format
+msgid "New version%s is available. Do you want to download it now?"
+msgstr ""
+"La nouvelle version %s est disponible. Voulez-vous la télécharger "
+"maintenant ?"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:361
+#, python-brace-format
+msgid ""
+"New version{0} is available.\n"
+"But it is not compatible with this version of NVDA: minimum version requred "
+"= {1}, last version tested  = {2}.\n"
+"Do you want to ignore this incompatibility and still download it now?"
+msgstr ""
+"La nouvelle version {0} est disponible. \n"
+"Mais elle n'est pas compatible avec cette version de NVDA: minimum version "
+"reuqise = {1}, dernière version testée = {2}.\n"
+"Voulez-vous ignorer cette incompatibilité et la télécharger quand même "
+"maintenant ?"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:382
+#, python-format
+msgid "You are up-to-date. %s is the latest version."
+msgstr "Vous êtes à jour, %s est la dernière version."
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:389
+msgid "Oops! There was a problem checking for updates. Please retry later"
+msgstr ""
+"Oups! Il y a un problème pour rechercher les mises à jour. Réessayer "
+"ultérieurement"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:544
+msgid "&Yes"
+msgstr "&Oui"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:549
+msgid "&No"
+msgstr "&Non"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:554
+msgid "&Later"
+msgstr "&Plus tard"
+
+#: globalPlugins/audacityAccessEnhancement/updateHandler/update_check.py:558
+msgid "Wha&t's new"
+msgstr "Quoi &de neuf"
+
+#: installTasks.py:42
+msgid "Do you want to keep current add-on configuration settings ?"
+msgstr ""
+"Voulez vous conserver les paramètres  actuels de configuration de "
+"l'extension ?"
+
+#: installTasks.py:44 installTasks.py:49
+#, python-format
+msgid "%s - installation"
+msgstr "%s - installation"
+
+#: installTasks.py:47
+msgid ""
+"Are you sure you don't want to keep the current add-on configuration "
+"settings?"
+msgstr ""
+"Voulez-vous vraiment ne pas conserver les paramètres actuels de "
+"configuration de l'extension ?"
+
+#: shared/au_addonConfigManager.py:190
+msgid ""
+"The configuration file of the add-on contains errors. The configuration has "
+"been  reset to factory defaults"
+msgstr ""
+"Le fichier de configuration de l'extension contient des erreurs. La "
+"configuration a été réinitialisée aux valeurs par défaut"

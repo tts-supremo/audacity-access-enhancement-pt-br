@@ -1,0 +1,818 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: audacityAccessEnhancement 3.4\n"
+"Report-Msgid-Bugs-To: paulber19 <paulber19@laposte.net>\n"
+"POT-Creation-Date: 2026-04-01 15:26+0200\n"
+"PO-Revision-Date: 2026-08-09 22:49-0300\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.9\n"
+
+#. Add-on summary, usually the user visible name of the addon.
+#. Translators: Summary for this add-on
+#. to be shown on installation and add-on information.
+#: buildVars.py:24
+msgid "Audacity multi-track editor: accessibility enhancement"
+msgstr "Audacity: aprimoramento de acessibilidade para o editor multipista"
+
+#. Add-on description
+#. Translators: Long description to be shown for this add-on
+#. on add-on information from add-ons manager
+#: buildVars.py:28
+msgid ""
+"This add-on adds extra functionality when working with Audacity\n"
+"\n"
+"* a script to report the audio position,\n"
+"* a script to report the selection,\n"
+"* a script to announce the state of the  \"Pause\",  \"Play\" and \"record\" "
+"buttons,\n"
+"* automatic audio position changes report ,\n"
+"* automatic selection changes report (can be disabled),\n"
+"* time spin box editting support,\n"
+"* use of spacebar to press a button,\n"
+"* script to report playback/recording peak level,\n"
+"* script to report playback/record slider level,\n"
+"* script to report playback speed,\n"
+"* script to display add-on user manual,\n"
+"* script to display audacity guide written by David Bailes.\n"
+"\n"
+"\n"
+"This version of the extension has been tested with audacity 3.7.1, 3.6.4, "
+"3.6.2, 3.5.1. Lower versions are no supported, nor 32-bit versions.\n"
+msgstr ""
+"Este complemento adiciona funcionalidades extras ao trabalhar com o "
+"Audacity:\n"
+"\n"
+"*   um script para informar a posição do áudio,\n"
+"*   um script para informar a seleção,\n"
+"*   um script para anunciar o estado dos botões \"Pausar\", \"Reproduzir\" e "
+"\"Gravar\",\n"
+"*   relatório automático de alterações na posição do áudio,\n"
+"*   relatório automático de alterações na seleção (podendo ser desativado),\n"
+"*   suporte para edição em campos de tempo (spin boxes),\n"
+"*   uso da barra de espaço para acionar botões,\n"
+"*   script para informar o nível de pico de reprodução/gravação,\n"
+"*   script para informar o nível do controle deslizante de reprodução/"
+"gravação,\n"
+"*   script para informar a velocidade de reprodução,\n"
+"*   script para exibir o manual do usuário do complemento,\n"
+"*   script para exibir o guia do Audacity escrito por David Bailes.\n"
+"\n"
+"Esta versão da extensão foi testada com as versões 3.7.1, 3.6.4, 3.6.2 e "
+"3.5.1 do Audacity. Versões anteriores não são suportadas, assim como versões "
+"de 32 bits.\n"
+
+#. Translators: the label of a message box dialog.
+#: installTasks.py:40
+msgid "Do you want to keep current add-on configuration settings ?"
+msgstr "Você deseja manter as configurações atuais do complemento?"
+
+#. Translators: the title of a message box dialog.
+#: installTasks.py:42 installTasks.py:47
+#, python-format
+msgid "%s - installation"
+msgstr "%s - instalação"
+
+#. Translators: the label of a message box dialog.
+#: installTasks.py:45
+msgid ""
+"Are you sure you don't want to keep the current add-on configuration "
+"settings?"
+msgstr ""
+"Você tem certeza de que não quer manter as configurações atuais do "
+"complemento?"
+
+#: shared\au_addonConfigManager.py:190
+msgid ""
+"The configuration file of the add-on contains errors. The configuration has "
+"been  reset to factory defaults"
+msgstr ""
+"O arquivo de configuração do complemento contém erros. A configuração foi "
+"redefinida para os padrões de fábrica"
+
+#. Translators: title of message box
+#: shared\au_addonConfigManager.py:193 appModules\audacity\__init__.py:902
+msgid "Warning"
+msgstr "Aviso"
+
+#. Translators: this is the default title of Information dialog.
+#: appModules\audacity\au_informationDialog.py:33
+msgid "Informations"
+msgstr "Informação"
+
+#. Translators: label of copy to clipboard button.
+#: appModules\audacity\au_informationDialog.py:58
+msgid "Co&py to Clipboard"
+msgstr "Copiar para a área de transferência"
+
+#. Translators: message to the user
+#. when the information has been copied to clipboard.
+#: appModules\audacity\au_informationDialog.py:83
+msgid "Copied"
+msgstr "Copiado"
+
+#. Translators: message to the user
+#. when the information cannot be copied to clipboard.
+#: appModules\audacity\au_informationDialog.py:90
+msgid "Error, the information cannot be copied to the clipboard"
+msgstr ""
+"Erro: as informações não poderam ser copiadas para a área de transferência"
+
+#. Translators: name of upper panel
+#: appModules\audacity\au_objects.py:18
+msgid "Upper panel"
+msgstr "Painel superior"
+
+#. Translators: name of lower panel
+#: appModules\audacity\au_objects.py:20
+msgid "Lower panel"
+msgstr "Painel inferior"
+
+#. Translators: name of main panel
+#: appModules\audacity\au_objects.py:22
+msgid "Main panel"
+msgstr "Painel principal"
+
+#. Translators: message to user when button record is pressed.
+#: appModules\audacity\au_objects.py:393 appModules\audacity\__init__.py:1273
+msgid "record button pressed"
+msgstr "botão de gravação pressionado"
+
+#. Translators: message to the user when no button is pressed.
+#: appModules\audacity\au_objects.py:406 appModules\audacity\__init__.py:1285
+msgid "No button pressed"
+msgstr "Nenhum botão pressionado"
+
+#. Translators: a part of message to the user to say one day.
+#: appModules\audacity\au_time.py:86
+msgid "one day"
+msgstr "um dia"
+
+#. Translators: a part of message to the user to say number of day.
+#: appModules\audacity\au_time.py:89
+#, python-format
+msgid "%s days"
+msgstr "%s dias"
+
+#. Translator: a part of message to the user to say one hour.
+#: appModules\audacity\au_time.py:93
+msgid "one hour"
+msgstr "uma hora"
+
+#. Translators: a part of message to the user to say  hours.
+#: appModules\audacity\au_time.py:96
+#, python-format
+msgid "%s hours"
+msgstr "%s horas"
+
+#. Translators: a part of message to the user to say  one minute.
+#: appModules\audacity\au_time.py:102
+msgid "1 minute"
+msgstr "1 minuto"
+
+#. Translators: a part of message to the user to say minutes.
+#: appModules\audacity\au_time.py:105
+#, python-format
+msgid "%s minutes"
+msgstr "%s minutos"
+
+#. Translators: a part to the user to say one second.
+#: appModules\audacity\au_time.py:111
+msgid "1 second {0}"
+msgstr "1 segundo {0}"
+
+#. Translators: a part of message to  the user to say seconds.
+#: appModules\audacity\au_time.py:114
+msgid "{0} seconds {1}"
+msgstr "{0} segundos {1}"
+
+#. Translators: a part of message to the user to say 0 second.
+#: appModules\audacity\au_time.py:118
+#, python-format
+msgid "0 second %s"
+msgstr "0 segundo %s"
+
+#. Translators: a part of message to the user to say seconds.
+#: appModules\audacity\au_time.py:124
+#, python-format
+msgid "%s second"
+msgstr "%s segundo"
+
+#. Translators: a part of message to the user to say 0 seconds.
+#: appModules\audacity\au_time.py:128
+msgid "0 second"
+msgstr "0 segundos"
+
+#. Translators: a part of message to the user to say one sample.
+#: appModules\audacity\au_time.py:133
+msgid "one sample"
+msgstr "uma amostra"
+
+#. Translators: a part of message to the user to say number of samples.
+#: appModules\audacity\au_time.py:136
+#, python-format
+msgid "%s samples"
+msgstr "%s amostras"
+
+#. Translators: a part of message to the user to say 0 sample.
+#: appModules\audacity\au_time.py:139
+msgid "0 sample"
+msgstr "0 amostra"
+
+#. Translators: message to the user
+#. to inform that audio position is at track start.
+#: appModules\audacity\au_timerControl.py:190
+msgid "Audio position at start of track"
+msgstr "Posição do áudio no início da pista"
+
+#. Translators: message to the user
+#. to inform that the  audio position is at selection start.
+#: appModules\audacity\au_timerControl.py:210
+msgid "Audio position at selection's start"
+msgstr "Posição do áudio no início da seleção"
+
+#. Translators: message to user to indicate selection informations.
+#: appModules\audacity\au_timerControl.py:267
+#: appModules\audacity\__init__.py:1219 appModules\audacity\__init__.py:1231
+msgid "Selection: "
+msgstr "Seleção "
+
+#. Translators: message to the user to inform that there is no selection.
+#. Translators: message to the user that there is no selection.
+#: appModules\audacity\au_timerControl.py:277
+#: appModules\audacity\au_timerControl.py:286
+msgid "no selection"
+msgstr "nenhuma seleção"
+
+#. Translators: the label of a dialog box message.
+#: appModules\audacity\au_utils.py:27
+#, python-format
+msgid "%s dialog is allready open"
+msgstr "A caixa de diálogo %s já está aberta"
+
+#. Translators:  title of all add-on dialog boxs.
+#: appModules\audacity\au_utils.py:36
+msgid "{addonSummary}'s add-on - {dialogTitle}"
+msgstr "Complemento do {addonSummary} – {dialogTitle}"
+
+#. Translators: message to the user to report state of record button.
+#: appModules\audacity\__init__.py:105
+msgid "Recording stopped"
+msgstr "Gravação interrompida"
+
+#. Translators: message to the user to report state of record button.
+#: appModules\audacity\__init__.py:108
+msgid "Recording"
+msgstr "Gravação"
+
+#. Translators:  label to indicate selection
+#: appModules\audacity\__init__.py:202
+msgid "selection: "
+msgstr "seleção "
+
+#. Translators: message to user to inform  that slider is not available.
+#. Translators: message to user to inform that meter peak is not available.
+#: appModules\audacity\__init__.py:249 appModules\audacity\__init__.py:289
+#, python-format
+msgid "%s not available"
+msgstr "%s não disponível"
+
+#. Translators: message to user that there is no track in tracks view.
+#: appModules\audacity\__init__.py:330
+msgid "No track"
+msgstr "Nenhuma faixa"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:466
+msgid "units of hours"
+msgstr "unidades de horas"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:468
+msgid "dozens of hours"
+msgstr "dezenas de horas"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:470
+msgid "units of minutes"
+msgstr "unidades de minutos"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:472
+msgid "dozens of minutes"
+msgstr "dezenas de minutos"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:474
+msgid "units of seconds"
+msgstr "unidades de segundos"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:476
+msgid "dozens of seconds"
+msgstr "dezenas de segundos"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:478
+msgid "hundreds of seconds"
+msgstr "centenas de segundos"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:480
+msgid "thounsands of seconds"
+msgstr "milhares de segundos"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:482
+msgid "tens thousands of seconds"
+msgstr "dezenas de milhares de segundos"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:484
+msgid "hundreds thousands of seconds"
+msgstr "centenas de milhares de segundos"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:486
+msgid "tenths of seconds"
+msgstr "décimos de segundo"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:488
+msgid "hundredths of seconds"
+msgstr "centésimos de segundo"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:490
+msgid "thousandths of seconds"
+msgstr "milésimos de segundo"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:492
+msgid "units of days"
+msgstr "unidades de dias"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:494
+msgid "dozens of days"
+msgstr "dezenas de dias"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:496
+msgid "units"
+msgstr "unidades"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:498
+msgid "dozens"
+msgstr "dezenas"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:500
+msgid "hundreds"
+msgstr "centenas"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:502
+msgid "thousands"
+msgstr "milhares"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:504
+msgid "tens of thousands"
+msgstr "dezenas de milhares"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:506
+msgid "hundreds of thousands"
+msgstr "centenas de milhares"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:508
+msgid "millions"
+msgstr "milhões"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:510
+msgid "units of samples"
+msgstr "unidades de amostra"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:512
+msgid "dozens of samples"
+msgstr "dezenas de amostras"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:514
+msgid "hundreds of samples"
+msgstr "centenas de amostras"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:516
+msgid "thounsands of samples"
+msgstr "milhares de amostras"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:518
+msgid "tens thousands of samples"
+msgstr "dezenas de milhares de amostras"
+
+#. Translators:  name of a digit in  selection format.
+#: appModules\audacity\__init__.py:520
+msgid "hundreds thousands of samples"
+msgstr "centenas de milhares de amostras"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:525
+msgid "hours"
+msgstr "horas"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:527
+msgid "minutes"
+msgstr "minutos"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:529
+msgid "thousands seconds"
+msgstr "milhares de segundos"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:531
+msgid "seconds"
+msgstr "segundos"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:533
+msgid "hundredths seconds"
+msgstr "centésimos de segundo"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:535
+msgid "milliseconds"
+msgstr "milissegundos"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:537
+msgid "days"
+msgstr "dias"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:539
+msgid "thousand samples"
+msgstr "mil amostras"
+
+#. Translators: name of a selection format digit group.
+#: appModules\audacity\__init__.py:541
+msgid "samples"
+msgstr "amostras"
+
+#: appModules\audacity\__init__.py:836
+msgid ""
+"Report the selection. Twice: report selection's first time. Third: report "
+"selection's second time"
+msgstr ""
+"Falar a seleção. Duas vezes: falar a seleção pela primeira vez. Terceira "
+"vez: falar a seleção pela segunda vez"
+
+#. Translators: Input help mode message
+#. for report selection limits command.
+#: appModules\audacity\__init__.py:840
+msgid "Report the selection"
+msgstr "Fala a seleção"
+
+#. Translators: Input help mode message
+#. for report selection's first timer  command.
+#: appModules\audacity\__init__.py:843
+msgid "Report selection's first time"
+msgstr "Falar a seleção pela primeira vez"
+
+#. Translators: Input help mode message
+#. for report selection's second timer command.
+#: appModules\audacity\__init__.py:846
+msgid "Report selection's second time"
+msgstr "Falar a seleção pela segunda vez"
+
+#. Translators: Input help mode message
+#. for report audio position command.
+#: appModules\audacity\__init__.py:849
+msgid "Report audio position"
+msgstr "Falar a posição do áudio"
+
+#: appModules\audacity\__init__.py:853
+msgid "Enable or disable automatic report of selection's changes"
+msgstr "Ativar ou desativar a fala automática das alterações na seleção"
+
+#. Translators: Input help mode message
+#. for toggle report transport button state command.
+#: appModules\audacity\__init__.py:856
+msgid "Report the pressed state of Pause , Play and  Record buttons"
+msgstr ""
+"Anuncie o estado de pressionamento dos botões Pausar, Reproduzir e Gravar"
+
+#. Translators: Input help mode message
+#. for report playback meter peak command.
+#: appModules\audacity\__init__.py:859
+msgid "Reports the current level of playback meter peak"
+msgstr "Fala o nível atual de pico do medidor de reprodução"
+
+#. Translators: Input help mode message
+#. for report record meter peak command.
+#: appModules\audacity\__init__.py:862
+msgid "Reports the current recording meter peak   level"
+msgstr "Fala o nível de pico atual do medidor de gravação"
+
+#. Translators: Input help mode message
+#. for report slider playback command.
+#: appModules\audacity\__init__.py:865
+msgid "Reports the playback level"
+msgstr "Fala o nível de reprodução"
+
+#. Translators: Input help mode message
+#. for report slider recording command.
+#: appModules\audacity\__init__.py:868
+msgid "Reports the recording level"
+msgstr "Fala o nível de gravação"
+
+#. Translators: Input help mode message
+#. for report playback speed command.
+#: appModules\audacity\__init__.py:871
+msgid "Reports the current playback speed level"
+msgstr "Fala o nível atual de velocidade de reprodução"
+
+#. Translators: Input help mode message
+#. for display add-on user manual command.
+#: appModules\audacity\__init__.py:874
+msgid "Display add-on user manual"
+msgstr "Guia do usuário para este assistente"
+
+#. Translators: Input help mode message
+#. for display audacity guide command.
+#: appModules\audacity\__init__.py:877
+msgid "Display audacity guide"
+msgstr "Exibir guia do Audacity"
+
+#. Translators: Input help mode message
+#. for launch module layer command.
+#: appModules\audacity\__init__.py:880
+msgid "Launch  command shell"
+msgstr "Iniciar o shell de comandos"
+
+#. Translators: Input help mode message
+#. for report duration command
+#: appModules\audacity\__init__.py:883
+msgid "Report the duration contained in a time edit zone"
+msgstr "Fale a duração contida em uma zona de edição de tempo"
+
+#. Translators: Input help mode message
+#. for display shell command help dialog command.
+#: appModules\audacity\__init__.py:886
+msgid "Display shell scripts's list"
+msgstr "Exibir a lista de scripts do shell"
+
+#: appModules\audacity\__init__.py:899 appModules\audacity\__init__.py:905
+msgid ""
+"The addon audacityAccessEnhancement is not compatible with this version of "
+"Audacity. The application module will be temporarily disabled."
+msgstr ""
+"O complemento audacityAccessEnhancement não é compatível com esta versão do "
+"Audacity. O módulo do aplicativo será desativado temporariamente."
+
+#. Translators: message for indicate shell command in input help mode.
+#: appModules\audacity\__init__.py:1016
+#, python-format
+msgid "(command: %s)"
+msgstr "(comando: %s)"
+
+#. Translators: message to the user when the selection changes.
+#. Translators: This is the label for a checkbox
+#. in the OptionsSettingsPanel
+#: appModules\audacity\__init__.py:1168
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:29
+msgid "Report automaticaly selection's changes"
+msgstr "Falar automaticamente alterações de seleção"
+
+#. Translators: message to the user when selection change cannot be reported.
+#: appModules\audacity\__init__.py:1171
+msgid "Don't report automaticaly selection change"
+msgstr "Não notificar sobre a alteração automática de seleção"
+
+#. Translators: message to the user when object is not in tracks view.
+#: appModules\audacity\__init__.py:1178
+msgid "Not in tracks view"
+msgstr "Não na visualização de pistas"
+
+#. Translators: message to the user when play button is pressed.
+#: appModules\audacity\__init__.py:1277
+msgid "play button pressed"
+msgstr "botão de reprodução pressionado"
+
+#. Translators: message to the user when pause button is pressed.
+#: appModules\audacity\__init__.py:1281
+msgid "Pause button pressed"
+msgstr "Botão pausar pressionado"
+
+#. Translators: message for user.
+#: appModules\audacity\__init__.py:1346
+msgid "Please wait ..."
+msgstr "Por favor, aguarde ..."
+
+#. Translators: message to user when add-on help is not found.
+#: appModules\audacity\__init__.py:1369
+msgid "Error: Add-on user manual is not found"
+msgstr "Erro: O guia do usuário deste complemento não foi encontrado."
+
+#. Translators: message to user when Audacity guide is not found.
+#: appModules\audacity\__init__.py:1390
+msgid "Error: audacity guide is not found"
+msgstr "Erro: o guia do Audacity não foi encontrado."
+
+#. Translators: this is the title of Helper dialog.
+#: appModules\audacity\__init__.py:1437
+msgid "Shell's scripts"
+msgstr "Scripts de shell"
+
+#. Translators: This is the label of the list
+#. appearing on Shell Scripts List Dialog.
+#: appModules\audacity\__init__.py:1470
+msgid "Scripts:"
+msgstr "Scripts:"
+
+#: appModules\audacity\__init__.py:1487
+msgid "&Run script"
+msgstr "&Executar script"
+
+#. Translators: This is the label for the Audacity settings dialog.
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:23
+msgid "Options"
+msgstr "Opções"
+
+#. Translators: This is the label for a checkbox
+#. OptionsSettingsPanel
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:37
+msgid "Use space bar and Enter keys to press button"
+msgstr "Use as teclas de espaço e Enter para pressionar o botão"
+
+#. Translators: This is the label for a checkbox
+#. OptionsSettingsPanel
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:44
+msgid "Report name of toolbars's Panels"
+msgstr "Falar o nome dos painéis das barras de ferramentas"
+
+#. Translators: This is the label for a checkbox
+#. OptionsSettingsPanel
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:51
+msgid "EnhancedAnnouncement  of edit spin boxes"
+msgstr "Fala aprimorada de caixas de rotação de edição"
+
+#. Translators: This is the label for the Advanced settings panel.
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:83
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:98
+msgid "Update"
+msgstr "Atualizar"
+
+#. Translators: This is the label for a checkbox
+#. UpdateSettingsPanel
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:92
+msgid "Automatically check for &updates"
+msgstr "Verificar automaticamente por atualizações"
+
+#. Translators: This is the label for a checkbox
+#. UpdateSettingsPanel
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:99
+msgid "Update also release versions to &developpement versions"
+msgstr ""
+"Atualize também as versões de lançamento para versões de desenvolvimento"
+
+#. translators: label for a button
+#. UpdateSettingsPanel
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:106
+msgid "&Check for update"
+msgstr "Verificar se há atualizações"
+
+#. translators: this is a label for a button in update settings panel.
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:111
+msgid "View &history"
+msgstr "Ver histórico"
+
+#. translators: title of the dialog.
+#: globalPlugins\audacityAccessEnhancement\au_configGui.py:154
+msgid "Settings"
+msgstr "Configurações"
+
+#. Translators: The progress message
+#. indicating the name of the add-on being downloaded.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:101
+msgid "Downloading {name}"
+msgstr "Baixando {name}"
+
+#. Translators: A message indicating that an error occurred
+#. while downloading an update to NVDA.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:116
+msgid "Error downloading update for {name}."
+msgstr "Erro ao baixar a atualização para {name}."
+
+#. Translators: message to user
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:170
+msgid "Cannot update {name} - missing file or invalid file format"
+msgstr ""
+"Não é possível atualizar {name} – arquivo ausente ou formato de arquivo "
+"inválido"
+
+#. Translators: The title of the dialog
+#. presented while an Addon is being updated.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:187
+msgid "Updating"
+msgstr "Atualizando"
+
+#. Translators: The message displayed while an addon is being updated.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:189
+msgid "Please wait while the add-on is being updated."
+msgstr "Por favor, aguarde enquanto o complemento é atualizado."
+
+#. Translators: The message displayed when an error occurs
+#. when installing an add-on package.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:211
+msgid "Failed to update {name} add-on"
+msgstr "Falha ao atualizar o complemento {name}"
+
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:255
+msgid "{summary} - update"
+msgstr "{resumo} – atualização"
+
+#. Translators: message to user that the update service is temporarily in maintenance
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:268
+msgid "The service is temporarily under maintenance. Please, try again later."
+msgstr ""
+"O serviço está temporariamente em manutenção. Por favor, tente novamente "
+"mais tarde."
+
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:295
+msgid ""
+"The update is not compatible with this version of NVDA. Minimum NVDA "
+"version: {minYear}.{minMajor}, last tested: {testedYear}.{testedMajor}."
+msgstr ""
+"A atualização não é compatível com esta versão do NVDA. Versão mínima do "
+"NVDA: {minYear}.{minMajor}; última testada: {testedYear}.{testedMajor}."
+
+#. Translators: message to user to report a new version.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:356
+#, python-format
+msgid "New version%s is available. Do you want to download it now?"
+msgstr "Uma nova versão%s está disponível. Deseja baixá-la agora?"
+
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:360
+msgid ""
+"New version{0} is available.\n"
+"But it is not compatible with this version of NVDA: minimum version requred "
+"= {1}, last version tested  = {2}.\n"
+"Do you want to ignore this incompatibility and still download it now?"
+msgstr ""
+"Uma nova versão{0} está disponível.\n"
+"No entanto, ela não é compatível com esta versão do NVDA: versão mínima "
+"necessária = {1}, última versão testada = {2}.\n"
+"Você deseja ignorar essa incompatibilidade e baixá-la mesmo assim?"
+
+#. Translators: message to user that add-on is up to date
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:381
+#, python-format
+msgid "You are up-to-date. %s is the latest version."
+msgstr "Você está atualizado. %s é a versão mais recente."
+
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:388
+msgid "Oops! There was a problem checking for updates. Please retry later"
+msgstr ""
+"Ops! Houve um problema ao verificar se há atualizações. Tente novamente mais "
+"tarde"
+
+#. Translators: This is a label of a button appearing
+#. on UpdateCheckResult dialog.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:543
+msgid "&Yes"
+msgstr "&Sim"
+
+#. Translators: This is a label of a button appearing
+#. on UpdateCheckResult dialog.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:548
+msgid "&No"
+msgstr "&No"
+
+#. Translators: The label of a button to remind the user later
+#. about performing some action.
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:553
+msgid "&Later"
+msgstr "&Mais tarde"
+
+#: globalPlugins\audacityAccessEnhancement\updateHandler\update_check.py:557
+msgid "Wha&t's new"
+msgstr "O que há de novo"
